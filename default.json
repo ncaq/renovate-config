@@ -6,6 +6,7 @@
   "extends": [
     "config:best-practices",
     ":maintainLockFilesMonthly",
+    "group:stylelint",
     "github>ncaq/renovate-config//preset/prefer-renovate",
     "github>ncaq/renovate-config//preset/base",
     "github>ncaq/renovate-config//preset/claude-marketplace",
