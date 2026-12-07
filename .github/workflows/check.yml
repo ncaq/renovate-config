@@ -25,4 +25,4 @@ jobs:
         with:
           persist-credentials: false
       - uses: ncaq/nix-composite-action@b98d52550c121c2fedbd234ca86fb170ff2c221f # v3.0.8
-      - run: nix run '.#nix-fast-build' -- --option eval-cache false --no-link --skip-cached --no-nom
+      - run: nix run '.#nix-fast-build' -- --skip-cached
