@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": [
+    "update-depsワークフローがRenovateのブランチへ足す、依存の固定の再生成コミットの作者であるncaq-update-depsアプリを、Renovate自身の作者として扱わせます。",
+    "Renovateは自分以外の作者のコミットがあるブランチを人手で編集されたとみなして以後の更新を止めるためです。",
+    "コミットする側のGitHub Appを作り直すとメールアドレスの数値部分が変わります。",
+    "リポジトリ側で`gitIgnoredAuthors`を指定すると、この値は上書きされます。"
+  ],
+  "gitIgnoredAuthors": ["368409613+ncaq-update-deps[bot]@users.noreply.github.com"]
+}
